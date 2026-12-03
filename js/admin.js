@@ -218,7 +218,7 @@
 
     const syncBanner = syncOn
       ? '<div class="notice" style="margin-bottom:1rem"><b>Guardado automático en carpeta <code>img/</code> activo.</b> Las imágenes que subas se guardan en <code>img/</code> y se sincroniza <code>js/catalog-data.js</code> para subir todo a Git.</div>'
-      : '<div class="notice" style="margin-bottom:1rem"><b>Modo solo navegador:</b> abriste <code>index.html</code> directo. Para guardar imágenes automáticamente en la carpeta <code>img/</code> y prepararlas para Git, abre el sistema ejecutando <b>iniciar.bat</b>.</div>';
+      : '';
 
     c.innerHTML = `<div class="topline"><h1>Productos</h1><div class="tools"><input id="pq" type="search" placeholder="Buscar producto"><button class="btn" id="newP">+ Nuevo producto</button></div></div>
       ${syncBanner}
