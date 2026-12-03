@@ -1,0 +1,28 @@
+SISTEMA DE LA VETERINARIA — solo HTML, CSS y JavaScript (sin Node, sin servidor, sin instalar nada)
+
+CÓMO USARLO
+1. Descomprime la carpeta.
+2. Para editar productos y que cualquier imagen que subas se guarde AUTOMÁTICAMENTE en la carpeta img/ (lista para subir a Git):
+   Haz doble clic en iniciar.bat (requiere Node.js; abre http://localhost:3000/#/admin).
+   También puedes abrir index.html directamente, pero en ese modo las fotos se guardan solo en tu navegador.
+3. Para entrar al panel: abajo de la página, "Acceso del administrador" (o agrega #/admin a la dirección).
+   Usuario: admin   Clave inicial: admin123  (el panel te pide cambiarla en Configuración).
+
+QUÉ INCLUYE
+- Tienda en la página principal: productos sin iniciar sesión, buscador, categorías, carrito, envío o recojo, pago simulado.
+- Panel admin: resumen, productos (con foto), pedidos, suscriptores, sorteo mensual, configuración y respaldo.
+- Club mensual de pago con código de socio, descuento y sorteo entre socios activos (uno por mes).
+
+PAGO DE PRUEBA (no cobra nada)
+Tarjeta 4111 1111 1111 1111, fecha futura, CVV 123.  La 4000 0000 0000 0002 simula un rechazo.
+
+IMPORTANTE (por ser todo local, sin servidor)
+- Los datos se guardan en el navegador de ESTA computadora. Úsalo siempre con el mismo navegador.
+- No lo abras en ventana privada/incógnito y no borres los "datos del sitio" del navegador: se perderían.
+- Descarga un RESPALDO seguido: Panel > Configuración > "Descargar respaldo". Para pasar todo a otra PC o navegador, usa "Restaurar desde archivo".
+- Un cliente en otro celular o PC no puede entrar a esta tienda: funciona en la computadora donde abres el archivo (ideal para demostraciones o un mostrador).
+- La contraseña del panel es una barrera básica (no hay servidor que la proteja). Úsalo en una PC de confianza.
+- Las fotos de productos se reducen para caber en el navegador; si aparece "no hay espacio", usa fotos más pequeñas.
+
+CAMBIAR LOS TEXTOS Y COLORES
+Datos de la veterinaria, envío, Club y premio se editan en el panel. Los colores están al inicio de css/base.css.

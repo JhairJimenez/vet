@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veterinaria — Tienda</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/store.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div id="storeRoot">
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#inicio"><img class="brand-logo" src="img/logo.png" alt="Logo"><span id="brandName">Veterinaria</span></a>
+      <nav class="nav" aria-label="Principal">
+        <a class="link" href="#productos">Productos</a>
+        <a class="link" href="#club">Club mensual</a>
+        <a class="link" href="#contacto">Contacto</a>
+        <button class="btn gold cart-btn" id="cartBtn" type="button" aria-label="Abrir carrito">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4h2.8l2.1 10.2a1.8 1.8 0 0 0 1.8 1.4h8.9a1.8 1.8 0 0 0 1.7-1.3l1.6-6.3H6.1" fill="currentColor" fill-opacity=".14"/><path d="M2.5 4h2.8l2.1 10.2a1.8 1.8 0 0 0 1.8 1.4h8.9a1.8 1.8 0 0 0 1.7-1.3l1.6-6.3H6.1"/><path d="M10 11.5h8.2M11 8v7.6M15.2 8v7.6"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor" fill-opacity=".2"/><circle cx="17.5" cy="19.5" r="1.6" fill="currentColor" fill-opacity=".2"/></svg></span> Carrito <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1 id="heroTitle">Cuidamos a tu mejor amigo</h1>
+          <p class="lead" id="tagline"></p>
+          <div class="cta">
+            <a class="btn" href="#productos">Ver productos</a>
+            <a class="btn ghost" href="#club">Conocer el Club</a>
+          </div>
+          <div class="facts" id="facts"></div>
+        </div>
+        <div class="tag-wrap">
+          <article class="tag" aria-label="Premio del mes">
+            <small>Premio de este mes para socios</small>
+            <h2 id="prizeTitle"></h2>
+            <p id="prizeDesc"></p>
+            <a class="btn" href="#club">Quiero participar</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Ventajas de la tienda">
+      <div class="wrap">
+        <div class="trust-item"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h11.5v9.5H2.5z" fill="currentColor" fill-opacity=".16"/><path d="M14 9h4.2l3.3 3.4V16H14V9Z" fill="currentColor" fill-opacity=".08"/><path d="M16 11h3.2l1.3 1.4H16V11Z"/><circle cx="7" cy="17.5" r="2" fill="#fff"/><circle cx="17.5" cy="17.5" r="2" fill="#fff"/><path d="M9 16h6.5M2.5 10h2.5"/></svg></span><div><b>Envío rápido o recojo</b><small>Entrega a domicilio o en tienda</small></div></div>
+        <div class="trust-item"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.6" fill="currentColor" fill-opacity=".14"/><path d="M2.5 9.5h19"/><rect x="5.5" y="12.5" width="4" height="3" rx=".7" fill="currentColor" fill-opacity=".22"/><path d="M13 14.5h5.5M15.5 12.5h3"/></svg></span><div><b>Pago fácil y seguro</b><small>Tarjeta, Yape o Plin</small></div></div>
+        <div class="trust-item"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4v4.5a4.5 4.5 0 0 0 9 0V4"/><path d="M4 4h2.5M13.5 4H16"/><path d="M10 13v2.5a4.8 4.8 0 0 0 9.5.8V12"/><circle cx="19.5" cy="10" r="2.2" fill="currentColor" fill-opacity=".22"/></svg></span><div><b>Calidad veterinaria</b><small>Productos seleccionados con cariño</small></div></div>
+        <div class="trust-item"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="3.5" rx="1" fill="currentColor" fill-opacity=".18"/><path d="M4.5 11.5h15v8a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5v-8Z" fill="currentColor" fill-opacity=".1"/><path d="M12 8v13"/><path d="M12 8H8.6a2.1 2.1 0 1 1 0-4.2C10.8 3.8 12 8 12 8Zm0 0h3.4a2.1 2.1 0 1 0 0-4.2C13.2 3.8 12 8 12 8Z"/></svg></span><div><b>Sorteo mensual</b><small>Premios exclusivos para socios</small></div></div>
+      </div>
+    </section>
+
+    <section class="block" id="productos">
+      <div class="wrap">
+        <div class="section-head"><h2>Productos</h2><p class="hint" id="shipInfo"></p></div>
+        <div class="tools">
+          <div class="pills" id="pills" role="group" aria-label="Filtrar por categoría"></div>
+          <input class="search" id="search" type="search" placeholder="Buscar producto" aria-label="Buscar producto">
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+    <section class="block club" id="club">
+      <div class="wrap">
+        <div>
+          <h2 id="clubName"></h2>
+          <ul id="benefits"></ul>
+          <p class="priceline"><b id="clubPrice"></b> <span id="clubDuration"></span></p>
+          <div class="cta">
+            <button class="btn gold" id="joinBtn" type="button">Suscribirme al Club</button>
+            <button class="btn ghost" id="memberBtn" type="button">Ya soy socio</button>
+          </div>
+        </div>
+        <aside class="winners" aria-label="Ganadores anteriores">
+          <h3>Ganadores de meses anteriores</h3>
+          <ol id="winners"></ol>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site" id="contacto">
+    <div class="wrap">
+      <div><b id="fName"></b><br><span id="fAddress"></span><br><span id="fHours"></span></div>
+      <div><b>Contacto</b><br><span id="fPhone"></span><br><span id="fEmail"></span><br><a id="fWa" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></div>
+      <div><a href="#/admin" class="hint">Acceso del administrador</a></div>
+    </div>
+  </footer>
+  <a class="wa-float" id="waFloat" target="_blank" rel="noopener" hidden aria-label="Escríbenos por WhatsApp"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8a9.1 9.1 0 0 0-7.8 13.8L3 21l4.6-1.2A9.1 9.1 0 1 0 12 2.8Z" fill="currentColor" fill-opacity=".18"/><path d="M9.4 8.5c-.3 0-.7.2-.9.6-.4.7-.3 1.7.4 2.8.9 1.5 2.3 2.7 4 3.4 1 .4 1.9.3 2.5-.2.3-.3.5-.7.4-1l-.9-1.1c-.2-.2-.5-.3-.8-.1l-.8.5c-.2.1-.5.1-.7 0a6.2 6.2 0 0 1-1.9-1.7c-.2-.2-.2-.5 0-.7l.4-.7c.2-.3.1-.6 0-.9l-.8-1.2c-.2-.3-.5-.4-.9-.4Z" fill="currentColor"/></svg></span> <span>WhatsApp</span></a>
+  </div>
+  <div id="adminRoot" hidden></div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div id="layer"></div>
+  <script src="js/catalog-data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/localapi.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
